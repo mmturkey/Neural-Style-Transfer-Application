@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Style Transfer</title>
+</head>
+<body>
+    <h2>Upload Content and Style Images</h2>
+    <form method="post" enctype="multipart/form-data">
+        Content Image: <input type="file" name="content"><br>
+        Style Image: <input type="file" name="style"><br>
+        Alpha (0 to 1): <input type="text" name="alpha" value="1.0"><br>
+        <input type="submit" value="Stylize">
+    </form>
+    {% if output_image %}
+        <h3>Stylized Output</h3>
+        <img src="{{ output_image }}" width="300">
+    {% endif %}
+</body>
+</html>
